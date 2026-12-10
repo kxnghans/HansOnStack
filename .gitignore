@@ -1,0 +1,16 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary & log files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Machine/account-specific context; never publish local access mappings.
+skills-context.local.md
+
+__pycache__/
+*.pyc
