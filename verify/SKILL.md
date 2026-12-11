@@ -29,7 +29,7 @@ Run non-interactive linting, static analysis, unit/integration testing, packagin
 2. **Type-Checking:** Run static type analysis (`tsc --noEmit`, `mypy`, etc.). Trace type contracts and resolve mismatches while preserving runtime semantics.
 3. **Testing:** Execute unit and integration tests. Fix underlying implementation bugs on failure; update test assertions only when the contract intentionally changed.
 4. **Build & Package:** Execute bundling or compilation commands and fix bundling, asset resolution, or linking errors.
-5. **Expo / Native Prebuild Gate (when an Expo project is detected or `/prebuild` is invoked):**
+5. **Expo / Native Prebuild Gate (opt-in — only when `/prebuild` or prebuild validation is explicitly requested):**
    - Run `expo doctor` and resolve dependency mismatches deliberately against compatible versions rather than blind `--fix`.
    - Validate production JS bundling (`expo export --platform all`).
    - Run `expo prebuild --clean` only under the native-source safeguards above; otherwise run non-destructive config inspection (`expo config`) and report why clean regeneration was skipped.
